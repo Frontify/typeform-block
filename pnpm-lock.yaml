@@ -186,14 +186,14 @@ importers:
   .:
     dependencies:
       '@frontify/app-bridge':
-        specifier: ^3.11.0
-        version: 3.12.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sinon@21.1.2)
+        specifier: ^4.0.0
+        version: 4.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@frontify/fondue':
         specifier: ^13.7.10
         version: 13.11.4(@babel/core@7.29.13(supports-color@7.2.0))(@babel/template@7.29.7)(@types/node@24.19.4)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(@udecode/plate-common@41.0.13(@types/react@18.3.32)(immer@10.1.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-dom@0.147.3(slate@0.102.0))(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(slate-react@0.102.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(slate@0.102.0))(slate@0.102.0))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(supports-color@7.2.0)(tailwindcss@3.4.19(yaml@2.9.1))(zustand@4.5.7(@types/react@18.3.32)(immer@10.1.1)(react@18.3.1))
       '@frontify/guideline-blocks-settings':
         specifier: ^3.0.6
-        version: 3.0.12(@babel/core@7.29.13(supports-color@7.2.0))(@babel/template@7.29.7)(@frontify/app-bridge@3.12.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sinon@21.1.2))(@types/node@24.19.4)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(@udecode/plate-common@41.0.13(@types/react@18.3.32)(immer@10.1.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-dom@0.147.3(slate@0.102.0))(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(slate-react@0.102.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(slate@0.102.0))(slate@0.102.0))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(supports-color@7.2.0)(tailwindcss@3.4.19(yaml@2.9.1))(zustand@4.5.7(@types/react@18.3.32)(immer@10.1.1)(react@18.3.1))
+        version: 3.0.12(@babel/core@7.29.13(supports-color@7.2.0))(@babel/template@7.29.7)(@frontify/app-bridge@4.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.4)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(@udecode/plate-common@41.0.13(@types/react@18.3.32)(immer@10.1.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-dom@0.147.3(slate@0.102.0))(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(slate-react@0.102.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(slate@0.102.0))(slate@0.102.0))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(supports-color@7.2.0)(tailwindcss@3.4.19(yaml@2.9.1))(zustand@4.5.7(@types/react@18.3.32)(immer@10.1.1)(react@18.3.1))
       '@typeform/embed-react':
         specifier: ^5.0.0
         version: 5.6.0(react@18.3.1)
@@ -862,13 +862,16 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@frontify/app-bridge@3.12.12':
-    resolution: {integrity: sha512-GM3Ig/1pstF3rfMsqQZmDIUrR8O2p5OJMJGSHC54TZy1XIf7Z3U42roBmQ8XvjQti2J7rkc0l7knNYj6IrjCYw==}
-    engines: {node: '>=18'}
+  '@frontify/app-bridge@4.0.0':
+    resolution: {integrity: sha512-sbYV+CPs7WGZyOj/Zg6sTvNvtXy+z+QQyFpbmWW7MdtCcAmhMqte5PM8Hv9HH9btzhdWYdf+b8ZLVNh2DrV6pQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       react: ^18
       react-dom: ^18
-      sinon: ^15 || ^16 || ^17 || ^18 || ^19 || ^20 || ^21
+      sinon: ^15 || ^16 || ^17 || ^18 || ^19 || ^20 || ^21 || ^22
+    peerDependenciesMeta:
+      sinon:
+        optional: true
 
   '@frontify/eslint-config-basic@1.0.16':
     resolution: {integrity: sha512-k9QsHem7MQyVuGBHx5DYyds+g/MlKQ0S+W5Cn2awamxBu/hIP4Kcwz1OJmb1wvoQ4MXFdPZtPGuqtwE9RGJQxA==}
@@ -1893,15 +1896,6 @@ packages:
   '@sindresorhus/merge-streams@4.0.0':
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
     engines: {node: '>=18'}
-
-  '@sinonjs/commons@3.0.1':
-    resolution: {integrity: sha512-K3mCHKQ9sVh8o1C9cxkwxaOmXoAMlDxC1mYyHrjqOWEcBjYr76t96zL2zlj5dUGZ3HSw240X1qgH3Mjf1yJWpQ==}
-
-  '@sinonjs/fake-timers@15.5.0':
-    resolution: {integrity: sha512-i7HpIYIsUmdSTQbtBjs2b3VqMgDsVDWfzVPV3MuUrXVqJNZmzFB8YJeM9SPms2bGg5zg7HvKH31sPS1WoLLRFg==}
-
-  '@sinonjs/samsam@10.0.2':
-    resolution: {integrity: sha512-8lVwD1Df1BmzoaOLhMcGGcz/Jyr5QY2KSB75/YK1QgKzoabTeLdIVyhXNZK9ojfSKSdirbXqdbsXXqP9/Ve8+A==}
 
   '@stylistic/eslint-plugin@5.10.0':
     resolution: {integrity: sha512-nPK52ZHvot8Ju/0A4ucSX1dcPV2/1clx0kLcH5wDmrE4naKso7TUC/voUyU1O9OTKTrR6MYip6LP0ogEMQ9jPQ==}
@@ -3095,10 +3089,6 @@ packages:
     resolution: {integrity: sha512-vtcDfH3TOjP8UekytvnHH1o1P4FcUdt4eQ1Y+Abap1tk/OB2MWQvcwS2ClCd1zuIhc3JKOx6p3kod8Vfys3E+A==}
     engines: {node: '>=0.3.1'}
 
-  diff@8.0.4:
-    resolution: {integrity: sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==}
-    engines: {node: '>=0.3.1'}
-
   direction@1.0.4:
     resolution: {integrity: sha512-GYqKi1aH7PJXxdhTeZBFrg8vUBeKXi+cNprXsC1kpJcbcVnV9wBsrOu1cQEdG0WeQwlfHiy3XvnKfIrJ2R0NzQ==}
     hasBin: true
@@ -3606,9 +3596,6 @@ packages:
 
   immer@10.1.1:
     resolution: {integrity: sha512-s2MPrmjovJcoMaHtx6K11Ra7oD05NT97w1IC5zpMkT6Atjr7H8LjaDd81iIxUYpMKSRRNMJE703M1Fhr/TctHw==}
-
-  immer@10.2.0:
-    resolution: {integrity: sha512-d/+XTN3zfODyjr89gM3mPq1WNX2B8pYsu7eORitdwyA2sBubnTl3laYlBk4sXY5FUa5qTZGBDPJICVbvqzjlbw==}
 
   imurmurhash@0.1.4:
     resolution: {integrity: sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==}
@@ -4250,9 +4237,6 @@ packages:
   mitt@2.1.0:
     resolution: {integrity: sha512-ILj2TpLiysu2wkBbWjAmww7TkZb65aiQO+DkVdUTBpBXq+MHYiETENkKFMtsJZX1Lf4pe4QOrTSjIfUwN5lRdg==}
 
-  mitt@3.0.1:
-    resolution: {integrity: sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==}
-
   mkdirp@0.5.6:
     resolution: {integrity: sha512-FP+p8RB8OWpF3YZBCrP5gtADmtXApB5AMLn+vdyA+PyxCjrCs00mjyUozssO33cwDeT3wNGdLxJ5M//YqtHAJw==}
     hasBin: true
@@ -4806,9 +4790,6 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  sinon@21.1.2:
-    resolution: {integrity: sha512-FS6mN+/bx7e2ajpXkEmOcWB6xBzWiuNoAQT18/+a20SS4U7FSYl8Ms7N6VTUxN/1JAjkx7aXp+THMC8xdpp0gA==}
-
   sisteransi@1.0.5:
     resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
 
@@ -4970,14 +4951,6 @@ packages:
   type-check@0.4.0:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
-
-  type-detect@4.0.8:
-    resolution: {integrity: sha512-0fr/mIH1dlO+x7TlcMy+bIDqKPsw/70tVyeHW787goQjhmqaZe10uwLujubK9q9Lg6Fiho1KUKDYz0Z7k7g5/g==}
-    engines: {node: '>=4'}
-
-  type-detect@4.1.0:
-    resolution: {integrity: sha512-Acylog8/luQ8L7il+geoSxhEkazvkslg7PSNKOX59mbB9cOveP5aq9h74Y7YU8yDpJwetzQQrfIwtf4Wp4LKcw==}
-    engines: {node: '>=4'}
 
   type-fest@5.10.0:
     resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
@@ -5959,14 +5932,10 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@frontify/app-bridge@3.12.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sinon@21.1.2)':
+  '@frontify/app-bridge@4.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      immer: 10.2.0
-      lodash-es: 4.18.1
-      mitt: 3.0.1
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
-      sinon: 21.1.2
       type-fest: 5.10.0
 
   '@frontify/eslint-config-basic@1.0.16(@typescript-eslint/utils@8.73.0(eslint@10.16.0(jiti@1.21.7)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3))(eslint@10.16.0(jiti@1.21.7)(supports-color@7.2.0))(prettier@3.10.2)(supports-color@7.2.0)(typescript@5.9.3)':
@@ -6302,13 +6271,13 @@ snapshots:
       - tsx
       - yaml
 
-  '@frontify/guideline-blocks-settings@3.0.12(@babel/core@7.29.13(supports-color@7.2.0))(@babel/template@7.29.7)(@frontify/app-bridge@3.12.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sinon@21.1.2))(@types/node@24.19.4)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(@udecode/plate-common@41.0.13(@types/react@18.3.32)(immer@10.1.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-dom@0.147.3(slate@0.102.0))(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(slate-react@0.102.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(slate@0.102.0))(slate@0.102.0))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(supports-color@7.2.0)(tailwindcss@3.4.19(yaml@2.9.1))(zustand@4.5.7(@types/react@18.3.32)(immer@10.1.1)(react@18.3.1))':
+  '@frontify/guideline-blocks-settings@3.0.12(@babel/core@7.29.13(supports-color@7.2.0))(@babel/template@7.29.7)(@frontify/app-bridge@4.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/node@24.19.4)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(@udecode/plate-common@41.0.13(@types/react@18.3.32)(immer@10.1.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-dom@0.147.3(slate@0.102.0))(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(slate-react@0.102.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(slate@0.102.0))(slate@0.102.0))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(supports-color@7.2.0)(tailwindcss@3.4.19(yaml@2.9.1))(zustand@4.5.7(@types/react@18.3.32)(immer@10.1.1)(react@18.3.1))':
     dependencies:
       '@ctrl/tinycolor': 4.3.2
       '@dnd-kit/core': 6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@dnd-kit/modifiers': 9.0.0(@dnd-kit/core@6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@dnd-kit/sortable': 10.0.0(@dnd-kit/core@6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
-      '@frontify/app-bridge': 3.12.12(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sinon@21.1.2)
+      '@frontify/app-bridge': 4.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@frontify/fondue': 13.11.4(@babel/core@7.29.13(supports-color@7.2.0))(@babel/template@7.29.7)(@types/node@24.19.4)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(@udecode/plate-common@41.0.13(@types/react@18.3.32)(immer@10.1.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-dom@0.147.3(slate@0.102.0))(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(slate-react@0.102.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(slate@0.102.0))(slate@0.102.0))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(scheduler@0.23.2)(slate-history@0.144.0(slate@0.102.0))(slate-hyperscript@0.138.3(slate@0.102.0))(supports-color@7.2.0)(tailwindcss@3.4.19(yaml@2.9.1))(zustand@4.5.7(@types/react@18.3.32)(immer@10.1.1)(react@18.3.1))
       '@frontify/sidebar-settings': 0.12.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tailwindcss/container-queries': 0.1.1(tailwindcss@3.4.19(yaml@2.9.1))
@@ -7289,19 +7258,6 @@ snapshots:
   '@sec-ant/readable-stream@0.4.1': {}
 
   '@sindresorhus/merge-streams@4.0.0': {}
-
-  '@sinonjs/commons@3.0.1':
-    dependencies:
-      type-detect: 4.0.8
-
-  '@sinonjs/fake-timers@15.5.0':
-    dependencies:
-      '@sinonjs/commons': 3.0.1
-
-  '@sinonjs/samsam@10.0.2':
-    dependencies:
-      '@sinonjs/commons': 3.0.1
-      type-detect: 4.1.0
 
   '@stylistic/eslint-plugin@5.10.0(eslint@10.16.0(jiti@1.21.7)(supports-color@7.2.0))':
     dependencies:
@@ -8559,8 +8515,6 @@ snapshots:
 
   diff@5.2.2: {}
 
-  diff@8.0.4: {}
-
   direction@1.0.4: {}
 
   dlv@1.1.3: {}
@@ -9181,8 +9135,6 @@ snapshots:
   ignore@7.0.16: {}
 
   immer@10.1.1: {}
-
-  immer@10.2.0: {}
 
   imurmurhash@0.1.4: {}
 
@@ -10118,8 +10070,6 @@ snapshots:
 
   mitt@2.1.0: {}
 
-  mitt@3.0.1: {}
-
   mkdirp@0.5.6:
     dependencies:
       minimist: 1.2.8
@@ -10639,13 +10589,6 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  sinon@21.1.2:
-    dependencies:
-      '@sinonjs/commons': 3.0.1
-      '@sinonjs/fake-timers': 15.5.0
-      '@sinonjs/samsam': 10.0.2
-      diff: 8.0.4
-
   sisteransi@1.0.5: {}
 
   slate-dom@0.147.3(slate@0.102.0):
@@ -10825,10 +10768,6 @@ snapshots:
   type-check@0.4.0:
     dependencies:
       prelude-ls: 1.2.1
-
-  type-detect@4.0.8: {}
-
-  type-detect@4.1.0: {}
 
   type-fest@5.10.0:
     dependencies:
